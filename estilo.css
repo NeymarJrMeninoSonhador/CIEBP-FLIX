@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+}
+
+h1 {
+    color: rgb(222, 38, 191);
+}
+
+.nav-bar {
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    background-color: rgb(5, 40, 158);
+    
+}
+
+.catalogo {
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.secao-filmes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:25px;
+}
+
+
+.nav-bar a{
+    color: rgb(247, 242, 247);
+    text-decoration: none;
+    padding: 15px;
+    font-size: 21px;
+
+}
+
+.nav-bar h1{
+    font-size: 30px;
+}
+
+
+
